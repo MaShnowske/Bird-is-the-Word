@@ -1507,7 +1507,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Crossword
   row: {fileID: 484060225}
   cell: {fileID: 251590624}
-  puzzle: {fileID: 11400000, guid: 565b0ead7fcfe487e86b1b3b4e00bf58, type: 2}
+  puzzle: {fileID: 11400000, guid: 589cb32ce5fc4f81a9e41c39210ea284, type: 2}
   style: {fileID: 11400000, guid: 17bdc6221aa14d20a6e3e023f454e429, type: 2}
   acrossText: {fileID: 0}
   downText: {fileID: 0}

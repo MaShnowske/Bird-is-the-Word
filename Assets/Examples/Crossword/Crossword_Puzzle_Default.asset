@@ -12,3 +12,42 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 258b4b1484554e93b06da8b88b538453, type: 3}
   m_Name: Crossword_Puzzle_Default
   m_EditorClassIdentifier: Assembly-CSharp::Crossword_Puzzle
+  grid: 'A P A R T _ _ B O S
+
+    S O D O I _ B E A K
+
+    C R O W N _ R I S E
+
+    O
+    C R _ T E E N I E
+
+    T H E E _ A N G S T
+
+    _ _ _ B I R D _ _ _
+
+    S C
+    U B A _ A M I S
+
+    H O P I N G _ E V A
+
+    A M E N _ T A L O N
+
+    W I N
+    G _ O V E R T
+
+    L C D _ _ S E E Y A'
+  clues: "APART: {1: Separated}\nBOS: {2: Mass. city}\nSODOI: {3: \"Me, too!\"}\nBEAK:
+    {4: Flyer's bill}\nCROWN: {5: Part of a flyer's head}\nRISE: {1: Go up}\nOCR:
+    {2: Text scanner: Abbr.}\nTEENIE: {3: ____-weenie}\nTHEE: {4: \"My country 'tis
+    of ___\"}\nANGST: {5: Apprehensive feeling}\nBIRD: Flyer ... or the \"Word\"\nSCUBA:
+    {1: Deep sea diver's acronym}\nAMIS: {2: French friends}\nHOPING: {3: Wishing
+    go-with}\nEVA: {4: Gabor or Mendes}\nAMEN: {5: Prayer's end}\nTALON: {1: Flyer's
+    claw}\nWING: {2: One of what a flyer flies with}\nOVERT: {3: Not Hidden}\nLCD:
+    {4: Digital-watch face; Abbr.} \nSEEYA: {5: \"Bye-bye\"}\nASCOT: {5: Broad-neck
+    scarf}\nPORCH: {4: Veranda}\nADORE: {3: Like a lot}\nROW: {2: Handle the oars}\nTINT:
+    {1: Add a bit of color to}\nBEING: {5: Existence}\nOASIS: {4: Camel's refuge}\nSKEET:
+    {3: Clay pigeon shoot}\nBRENDA: {2: Lee or Starr}\nEAR: {1: Anvil location}\nEBBING:
+    {5: Flowing counterpart}\nIAN: {4: Fleming who created James Bond}\nSHAWL: {3:
+    Shoulder covering}\nCOMIC: {2: Funny sort}\nUPEND: {1: Capsize}\nMELEE: {5: Altercation}\nIVORY:
+    {4: Classic soap brand}\nSANTA: {3: ___ Claus}\nGTOS: {2: '70s sporty cars}\nAVE:
+    {1: \"Hail!,\" to Ceasar}"
