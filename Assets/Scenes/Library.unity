@@ -1458,6 +1458,91 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1001 &276171942
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4291007860917214423, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: goToScene
+      value: 'Grand Hallway To Brickyard '
+      objectReference: {fileID: 0}
+    - target: {fileID: 5090763378628188903, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_Name
+      value: Portal With Key
+      objectReference: {fileID: 0}
+    - target: {fileID: 6199080469314685631, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_Size.x
+      value: 0.073550105
+      objectReference: {fileID: 0}
+    - target: {fileID: 6199080469314685631, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_Size.y
+      value: 3.9477968
+      objectReference: {fileID: 0}
+    - target: {fileID: 6199080469314685631, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.46322495
+      objectReference: {fileID: 0}
+    - target: {fileID: 6199080469314685631, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.4421866
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -14.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7.83
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1129086095}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+--- !u!4 &276171943 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6606379829042372097, guid: 6d87971fc087f43a3ba24169c70c9e3d, type: 3}
+  m_PrefabInstance: {fileID: 276171942}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &322155238
 GameObject:
   m_ObjectHideFlags: 0
@@ -2963,7 +3048,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8935212285797188359, guid: 1a07f15bd7acc408495023563b74cf7f, type: 3}
       propertyPath: goToScene
-      value: Garden
+      value: Grand Hallway To Garden
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4259,6 +4344,97 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1129086094
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1129086095}
+  - component: {fileID: 1129086096}
+  m_Layer: 0
+  m_Name: 'Red Door '
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1129086095
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1129086094}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.461, y: 0.19530642, z: 0}
+  m_LocalScale: {x: 0.041919783, y: 0.9884429, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 276171943}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1129086096
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1129086094}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -8141671266568310175, guid: 696f0195ede9d44059dc3d91afd52cbb, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 2.34, y: 5.31}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
 --- !u!1 &1133870665
 GameObject:
   m_ObjectHideFlags: 0
@@ -5412,7 +5588,7 @@ GameObject:
   - component: {fileID: 1460595307}
   - component: {fileID: 1460595308}
   m_Layer: 0
-  m_Name: 'Red Door '
+  m_Name: 'Green Door '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6588,6 +6764,67 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1001 &1702937402
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 42.19
+      objectReference: {fileID: 0}
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -21.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 878858777098446160, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2497164430021120947, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: m_Name
+      value: Scroll
+      objectReference: {fileID: 0}
+    - target: {fileID: 9095672775368031680, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
+      propertyPath: itemName
+      value: 4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
 --- !u!1 &1745444655
 GameObject:
   m_ObjectHideFlags: 0
@@ -7867,6 +8104,8 @@ SceneRoots:
   - {fileID: 2022833670}
   - {fileID: 2480201276866214421}
   - {fileID: 2125574214}
+  - {fileID: 276171942}
   - {fileID: 165820778}
   - {fileID: 1245047853}
   - {fileID: 2038612040}
+  - {fileID: 1702937402}
