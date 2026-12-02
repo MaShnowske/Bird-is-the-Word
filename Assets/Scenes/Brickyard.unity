@@ -684,7 +684,7 @@ Transform:
   m_GameObject: {fileID: 760516534}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.08, y: 1.75, z: -10}
+  m_LocalPosition: {x: 15.93, y: 1.75, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1108,7 +1108,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8581578472560843478, guid: 1a07f15bd7acc408495023563b74cf7f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 25.38
+      value: 27.28
       objectReference: {fileID: 0}
     - target: {fileID: 8581578472560843478, guid: 1a07f15bd7acc408495023563b74cf7f, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1148,7 +1148,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8935212285797188359, guid: 1a07f15bd7acc408495023563b74cf7f, type: 3}
       propertyPath: goToScene
-      value: Big Hallway
+      value: Grand Hall From Brickyard
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2737,7 +2737,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8583959437258403606, guid: 32a6b9da74cd94c2e8e32af9d3e6d74d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.08
+      value: 15.93
       objectReference: {fileID: 0}
     - target: {fileID: 8583959437258403606, guid: 32a6b9da74cd94c2e8e32af9d3e6d74d, type: 3}
       propertyPath: m_LocalPosition.y

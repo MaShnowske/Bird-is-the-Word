@@ -30,10 +30,16 @@ EditorBuildSettings:
     path: Assets/Examples/Crossword/Crossword.unity
     guid: da853995c81964304b805bd80acdf5a4
   - enabled: 1
-    path: Assets/Scenes/Grand Hall from Garden.unity
+    path: Assets/Scenes/Grand Hall 1.unity
+    guid: dd6d88473458f4090ac5e799016fcd1c
+  - enabled: 1
+    path: Assets/Scenes/Grand Hall From Brickyard.unity
+    guid: e10fadba7408b4159b38c6315d3ff504
+  - enabled: 1
+    path: Assets/Scenes/GH.unity
     guid: 0483c2982377c44d58e47ecc724a1b05
   - enabled: 1
-    path: Assets/Scenes/Grand Hall.unity
+    path: Assets/Scenes/Grand Hall From Garden.unity
     guid: 899396ef84f954e1889640286d8062e8
   - enabled: 1
     path: Assets/Scenes/Library.unity

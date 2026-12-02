@@ -2189,7 +2189,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9095672775368031680, guid: 516ae969b7a4141329bd9a5cd487146e, type: 3}
       propertyPath: itemName
-      value: SHADER
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
