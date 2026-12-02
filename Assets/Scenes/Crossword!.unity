@@ -495,6 +495,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Crossword_Cell
   answer: 
+  number: 0
 --- !u!114 &251590630
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1062,7 +1063,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1169732100
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1772,33 +1773,16 @@ MonoBehaviour:
   m_GameObject: {fileID: 1832765996}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ee33b3caf05c942e6bca32c339d9ba58, type: 3}
+  m_Script: {fileID: 11500000, guid: ce811b77080b3489bae6898e79a4418b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Crossword
   row: {fileID: 484060225}
   cell: {fileID: 251590624}
-  grid: '_ _ _ P _ M A S K
-
-    S P R I T E _ _ _
-
-    H _ _ X _ S _ _ _
-
-    A _
-    _ E _ H U E _
-
-    D _ _ L _ _ _ F _
-
-    E _ _ _ _ A _ F _
-
-    R E N D E R
-    _ E _
-
-    _ _ _ O _ T _ C _
-
-    F O N T _ _ _ T _'
-  cellSpacing: 6
-  showNumbers: 1
-  wrongColor: {r: 1, g: 0, b: 0, a: 1}
+  puzzle: {fileID: 11400000, guid: 589cb32ce5fc4f81a9e41c39210ea284, type: 2}
+  style: {fileID: 11400000, guid: 17bdc6221aa14d20a6e3e023f454e429, type: 2}
+  acrossText: {fileID: 0}
+  downText: {fileID: 0}
+  hiddenChars: '!@#$%^&*()'
 --- !u!1 &1869036299
 GameObject:
   m_ObjectHideFlags: 0
@@ -1817,7 +1801,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1869036300
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1980,6 +1964,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76850758694940bebe5442da345acede, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Crossword_TestButtons
+  crossword: {fileID: 0}
+  clues: []
+  allButtons: 1
+  buttonSize: {x: 150, y: 32}
+  spacing: 10
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
