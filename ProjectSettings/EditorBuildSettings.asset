@@ -27,6 +27,15 @@ EditorBuildSettings:
     path: Assets/Scenes/Garden.unity
     guid: c36a07ae5be454c91b1ca70a42ae28aa
   - enabled: 1
+    path: Assets/Scenes/GHfBY Cut scene 1.unity
+    guid: 97af86ab69d854346a477ae654894e1c
+  - enabled: 1
+    path: Assets/Scenes/GHfBY Cut scene 2.unity
+    guid: 85cf69270568d4f43be0f52240894068
+  - enabled: 1
+    path: Assets/Scenes/GHfBY Cut scene 3.unity
+    guid: 83b21496131b44fb6a10ef027b0fc6d0
+  - enabled: 1
     path: Assets/Examples/Crossword/Crossword.unity
     guid: da853995c81964304b805bd80acdf5a4
   - enabled: 1
