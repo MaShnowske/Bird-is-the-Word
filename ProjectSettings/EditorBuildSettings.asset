@@ -39,10 +39,10 @@ EditorBuildSettings:
     path: Assets/Scenes/Grand Hallway to Brickyard.unity
     guid: 0483c2982377c44d58e47ecc724a1b05
   - enabled: 1
-    path: Assets/Scenes/Grand Hall From Garden.unity
+    path: Assets/Scenes/Grand Hall from Garden.unity
     guid: 899396ef84f954e1889640286d8062e8
   - enabled: 1
-    path: Assets/Scenes/Library.unity
+    path: Assets/Scenes/LIbrary From Brickyard.unity
     guid: 845742fb4fa32498d821be79b7e0c325
   - enabled: 1
     path: Assets/Scenes/Top of Tower (Cut Scene).unity
