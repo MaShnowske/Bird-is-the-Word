@@ -702,15 +702,52 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MusicManager
   themes:
-  - clip: {fileID: 8300000, guid: b9d02ef7d392d471894e1e34657ce411, type: 3}
+  - clip: {fileID: 8300000, guid: 40c308fbf82fc4fe78f162b8fe2f09e5, type: 3}
     sceneAssets:
+    - {fileID: 102900000, guid: 7c58d09a968f64c0ea10c70a9259704f, type: 3}
+    - {fileID: 102900000, guid: f10ad3d285b194040babf2b69411fedf, type: 3}
+    - {fileID: 102900000, guid: 45c099298b50a470aabeaa8d36ab10f6, type: 3}
+    - {fileID: 102900000, guid: e24d19e53cb8a46efb783199e66f6d7c, type: 3}
+    - {fileID: 102900000, guid: 3c95aa9f1aea2472eac60c631d32a1a1, type: 3}
+    - {fileID: 102900000, guid: 1e3bffc6693e64e05b660885076923b4, type: 3}
+    - {fileID: 102900000, guid: c36a07ae5be454c91b1ca70a42ae28aa, type: 3}
+    - {fileID: 102900000, guid: 97af86ab69d854346a477ae654894e1c, type: 3}
+    - {fileID: 102900000, guid: 85cf69270568d4f43be0f52240894068, type: 3}
+    - {fileID: 102900000, guid: 83b21496131b44fb6a10ef027b0fc6d0, type: 3}
+    - {fileID: 102900000, guid: 104a3ece9892b41278bbce072c96642b, type: 3}
+    - {fileID: 102900000, guid: e10fadba7408b4159b38c6315d3ff504, type: 3}
     - {fileID: 102900000, guid: 899396ef84f954e1889640286d8062e8, type: 3}
-    sceneNames:
-    - Grand Hall From Garden
-  - clip: {fileID: 8300000, guid: e4fadf802d0a443258b8f8097f50cfa1, type: 3}
-    sceneAssets:
+    - {fileID: 102900000, guid: dd6d88473458f4090ac5e799016fcd1c, type: 3}
+    - {fileID: 102900000, guid: 0483c2982377c44d58e47ecc724a1b05, type: 3}
+    - {fileID: 102900000, guid: 77ec702f9f50b49d98898351555e040c, type: 3}
+    - {fileID: 102900000, guid: 845742fb4fa32498d821be79b7e0c325, type: 3}
+    - {fileID: 102900000, guid: 6de27b6e8fdbc4225a32124ed2cf4905, type: 3}
+    - {fileID: 102900000, guid: fa8fc50e43762456fbc0f698ffcf5f75, type: 3}
+    - {fileID: 102900000, guid: c36a07ae5be454c91b1ca70a42ae28aa, type: 3}
+    - {fileID: 102900000, guid: c36a07ae5be454c91b1ca70a42ae28aa, type: 3}
     - {fileID: 102900000, guid: c36a07ae5be454c91b1ca70a42ae28aa, type: 3}
     sceneNames:
+    - Big Hallway From Grand Hall
+    - Big Hallway from Top of Tower
+    - Big Hallway
+    - Brickyard from Cut Scene
+    - Brickyard
+    - Crossword!
+    - Garden
+    - GHfBY Cut scene 1
+    - GHfBY Cut scene 2
+    - GHfBY Cut scene 3
+    - Grand Hall From Brickyard Cut Scene
+    - Grand Hall From Brickyard
+    - Grand Hall from Garden
+    - Grand Hall To Garden
+    - Grand Hallway to Brickyard
+    - Lfrom Big Hallway
+    - Lfrom Brickyard
+    - Lfrom Garden
+    - Top of Tower Enterence
+    - Garden
+    - Garden
     - Garden
   info: '1. Import the MusicManager package
 

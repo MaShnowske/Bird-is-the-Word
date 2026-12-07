@@ -210,6 +210,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &82441672
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 650822109883553617, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_Name
+      value: GameManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14.86523
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5.75318
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
 --- !u!1001 &249823334
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -224,7 +281,7 @@ PrefabInstance:
       objectReference: {fileID: 1632174248}
     - target: {fileID: 1460396730971586722, guid: 165c08e735ddd463d8c24bf6ef09991d, type: 3}
       propertyPath: textToTrigger
-      value: Try to reach my glory!!
+      value: Trying to reach my glory!!
       objectReference: {fileID: 0}
     - target: {fileID: 1726161981724274712, guid: 165c08e735ddd463d8c24bf6ef09991d, type: 3}
       propertyPath: m_Name
@@ -2069,7 +2126,7 @@ PrefabInstance:
       objectReference: {fileID: 1632174248}
     - target: {fileID: 1460396730971586722, guid: 165c08e735ddd463d8c24bf6ef09991d, type: 3}
       propertyPath: textToTrigger
-      value: oh hell nah
+      value: oh hell nah.
       objectReference: {fileID: 0}
     - target: {fileID: 1460396730971586722, guid: 165c08e735ddd463d8c24bf6ef09991d, type: 3}
       propertyPath: endTriggerAfter
@@ -2661,6 +2718,7 @@ SceneRoots:
   - {fileID: 1606165106}
   - {fileID: 1350131715}
   - {fileID: 1231989681}
+  - {fileID: 82441672}
   - {fileID: 1168243373}
   - {fileID: 1111290869}
   - {fileID: 1598208700}

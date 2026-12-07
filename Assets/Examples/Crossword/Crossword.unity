@@ -1511,6 +1511,8 @@ MonoBehaviour:
   style: {fileID: 11400000, guid: 17bdc6221aa14d20a6e3e023f454e429, type: 2}
   acrossText: {fileID: 0}
   downText: {fileID: 0}
+  hiddenChars: "!@#$%\u03DF\u01EF^\u03E7&\u040A*\u0414\u03F0\u03EA\u03E0()\xB6\u0133.\u03E3\u01A3
+    \u0197\u0186\u01BB\u0238\u01A8\u0195\u01C2\u0141.,\u0153\"'\xB4\u0126\u2202\u013F\xAE\u2020\u0192\xA5\xA9\u0183\xA5\u02D9\xA8\u2206\u02C6\u02DA\xF8\xAC\u03C0\xAC\u03C0\xAB\u2018\u201C\u2013\xE6\u2026\xF7\u2265\u2264\xAC\xB5\u02DA\u02DC\u2206\u222B\u02D9\u221A\xA9\u221A\u0192\xE7\u2248\u03A9\u2248\t\u0466\u03A9\xE5\xA1\u2122\xA3\xA2\u221E\xA7\xB6\u2022\xAA\xBA\u2013\u2013\u2260"
 --- !u!1 &1869036299
 GameObject:
   m_ObjectHideFlags: 0
