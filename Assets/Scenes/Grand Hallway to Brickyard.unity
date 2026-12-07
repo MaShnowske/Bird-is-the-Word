@@ -926,7 +926,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8935212285797188359, guid: 1a07f15bd7acc408495023563b74cf7f, type: 3}
       propertyPath: goToScene
-      value: Garden
+      value: Lfrom Brickyard
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -999,7 +999,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8935212285797188359, guid: 1a07f15bd7acc408495023563b74cf7f, type: 3}
       propertyPath: goToScene
-      value: Library
+      value: Brickyard
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

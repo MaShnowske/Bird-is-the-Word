@@ -1215,7 +1215,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8935212285797188359, guid: 1a07f15bd7acc408495023563b74cf7f, type: 3}
       propertyPath: goToScene
-      value: Big Hallway
+      value: Big Hallway from Top of Tower
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

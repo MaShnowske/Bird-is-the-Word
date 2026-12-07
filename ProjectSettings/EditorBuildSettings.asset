@@ -27,6 +27,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Garden.unity
     guid: c36a07ae5be454c91b1ca70a42ae28aa
   - enabled: 1
+    path: Assets/Scenes/Big Hallway from Top of Tower.unity
+    guid: f10ad3d285b194040babf2b69411fedf
+  - enabled: 1
     path: Assets/Scenes/GHfBY Cut scene 1.unity
     guid: 97af86ab69d854346a477ae654894e1c
   - enabled: 1
@@ -51,7 +54,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Grand Hall from Garden.unity
     guid: 899396ef84f954e1889640286d8062e8
   - enabled: 1
-    path: Assets/Scenes/LIbrary From Brickyard.unity
+    path: Assets/Scenes/Lfrom Brickyard.unity
     guid: 845742fb4fa32498d821be79b7e0c325
   - enabled: 1
     path: Assets/Scenes/Top of Tower (Cut Scene).unity
